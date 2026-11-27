@@ -111,7 +111,7 @@ buttons.siren.addEventListener("click", () => {
     sirenTapTimer = setTimeout(async () => {
       sirenTapTimer = null; sirenTapCount = 0;
       await performSingleSirenTap();
-    }, 500);
+    }, 1000);
     return;
   }
   clearSirenTapTimer();
