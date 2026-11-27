@@ -8,17 +8,17 @@ const buttons = {
 
 // These filenames match the supplied audio file names exactly.
 const tones = [
-  { file: "sounds/Siren Wail.mp3", frequency: 620 },
-  { file: "sounds/Siren Yelp.mp3", frequency: 820 },
-  { file: "sounds/Siren Buzzer.mp3", frequency: 220 }
+  { file: "sounds/Siren Wail.wav", frequency: 620 },
+  { file: "sounds/Siren Yelp.wav", frequency: 820 },
+  { file: "sounds/Siren Buzzer.wav", frequency: 220 }
 ];
 const state = { response: false, siren: false, scene: false, horn: false, toneIndex: 0 };
 const clips = {
   tones: tones.map(tone => new Audio(tone.file)),
-  response: new Audio("sounds/Siren 999.mp3"),
-  scene: new Audio("sounds/Siren Arrived Scene.mp3"),
-  cancel: new Audio("sounds/Siren Cancel All.mp3"),
-  horn: new Audio("sounds/Siren Bullhorn.mp3")
+  response: new Audio("sounds/Siren 999.wav"),
+  scene: new Audio("sounds/Siren Arrived Scene.wav"),
+  cancel: new Audio("sounds/Siren Cancel All.wav"),
+  horn: new Audio("sounds/Siren Bullhorn.wav")
 };
 clips.tones.forEach(audio => audio.loop = true);
 clips.horn.loop = true;
