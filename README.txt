@@ -1,8 +1,8 @@
-FULL ALERT AUDIO PACKAGE V20
-Upload index.html, styles.css, app.js, assets, and the four files in sounds to the repository root. Merge the supplied sounds folder with the existing GitHub sounds folder; do not delete the existing siren WAV files.
-Included mappings:
-- INCIDENT -> sounds/New incident.mp3
-- CALL -> sounds/Sepura PTP Call.mp3
-- STATUS -> sounds/Sepura notification.m4a
-- ZOLL -> sounds/Zoll red alarm_.mp3
-All four are independent one-shot audio and can play over an active siren.
+ALERT TOGGLE + RESPONSIVE V21
+Upload index.html, styles.css, app.js, assets, and the complete sounds folder.
+- Incident, Call, Status and Zoll remain illuminated for the full duration of their audio.
+- Pressing an illuminated alert button stops its audio immediately and switches it off.
+- Alert sounds remain independent and can overlap the siren.
+- The unused upper photographed roof-light row is covered with ambulance yellow.
+- Grille overlays are repositioned over the existing photographed grille lenses to remove the duplicate row.
+- iPhone/iPad support both portrait and landscape layouts; the rotate-device lock is removed.
