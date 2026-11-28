@@ -94,3 +94,27 @@
 .hl-left{left:25.04%!important;top:53.18%!important;width:11.18%!important;height:8.42%!important;clip-path:polygon(5% 11%,19% 3%,83% 0,97% 13%,91% 68%,79% 90%,22% 98%,7% 81%)!important;background:#fff3bd!important;mix-blend-mode:normal!important}
 .hl-right{right:25.04%!important;top:53.18%!important;width:11.18%!important;height:8.42%!important;clip-path:polygon(3% 13%,17% 0,81% 3%,95% 11%,93% 81%,78% 98%,21% 90%,9% 68%)!important;background:#fff3bd!important;mix-blend-mode:normal!important}
 /* Headlamp timing remains one sustained opposite-side flash, unchanged from V15. */
+/* V17 precise headlamp alignment measured against the 1536x1024 ambulance asset. */
+.hl-left{
+  left:24.87%!important;
+  top:52.54%!important;
+  width:11.72%!important;
+  height:10.16%!important;
+  clip-path:polygon(7% 4%,87% 9%,98% 44%,92% 85%,82% 95%,13% 80%,1% 47%)!important;
+  border-radius:0!important;
+  background:radial-gradient(ellipse at 48% 46%,#fff 0 16%,#fff8d8 34%,#ffe8a6 61%,#ffd879 100%)!important;
+  mix-blend-mode:screen!important;
+}
+.hl-right{
+  right:24.87%!important;
+  top:52.54%!important;
+  width:11.72%!important;
+  height:10.16%!important;
+  clip-path:polygon(13% 9%,93% 4%,99% 47%,87% 80%,18% 95%,8% 85%,2% 44%)!important;
+  border-radius:0!important;
+  background:radial-gradient(ellipse at 52% 46%,#fff 0 16%,#fff8d8 34%,#ffe8a6 61%,#ffd879 100%)!important;
+  mix-blend-mode:screen!important;
+}
+/* Keep the existing single opposite-side headlamp pattern, but reveal reflector detail rather than drawing an opaque block. */
+@keyframes headLeftRoof{0%{opacity:.04}5%{opacity:.82;box-shadow:inset 0 0 20px #fff,0 0 14px rgba(255,222,125,.78)}43%{opacity:.82;box-shadow:inset 0 0 20px #fff,0 0 14px rgba(255,222,125,.78)}49%,100%{opacity:.04;box-shadow:none}}
+@keyframes headRightRoof{0%,49%{opacity:.04;box-shadow:none}55%{opacity:.82;box-shadow:inset 0 0 20px #fff,0 0 14px rgba(255,222,125,.78)}93%{opacity:.82;box-shadow:inset 0 0 20px #fff,0 0 14px rgba(255,222,125,.78)}99%,100%{opacity:.04;box-shadow:none}}
