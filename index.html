@@ -1,15 +1,16 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Siren Controller Simulator</title><link rel="stylesheet" href="styles.css"></head><body>
-<div class="rotate"><b>Rotate device sideways</b><span>This simulator operates in landscape.</span></div>
-<main class="page-shell">
-<section class="ambulance-photo" id="lightbar" aria-label="Front ambulance warning-light display">
-<img src="assets/ambulance-front.webp" alt="Front view of a Fiat ambulance">
-<div class="roof-grid">
-<i class="roof-segment r1 top phase-a"><b></b><b></b><b></b></i><i class="roof-segment r1 bottom phase-b"><b></b><b></b><b></b></i><i class="roof-segment r2 top phase-a"><b></b><b></b><b></b></i><i class="roof-segment r2 bottom phase-b"><b></b><b></b><b></b></i><i class="roof-segment r3 top phase-b"><b></b><b></b><b></b></i><i class="roof-segment r3 bottom phase-a"><b></b><b></b><b></b></i><i class="roof-segment r4 top phase-a"><b></b><b></b><b></b></i><i class="roof-segment r4 bottom phase-b"><b></b><b></b><b></b></i><i class="roof-segment r5 top phase-b"><b></b><b></b><b></b></i><i class="roof-segment r5 bottom phase-a"><b></b><b></b><b></b></i><i class="roof-segment r6 top phase-a"><b></b><b></b><b></b></i><i class="roof-segment r6 bottom phase-b"><b></b><b></b><b></b></i><i class="roof-segment r7 top phase-a"><b></b><b></b><b></b></i><i class="roof-segment r7 bottom phase-b"><b></b><b></b><b></b></i>
-</div>
-<i class="flash mirror-left phase-a"></i><i class="flash mirror-right phase-b"></i><i class="flash grille-left phase-b"></i><i class="flash grille-right phase-a"></i>
-<i class="headlight-flash headlight-left phase-a"></i><i class="headlight-flash headlight-right phase-b"></i>
-<div class="registration">UCB1</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Siren Controller Simulator</title><link rel="stylesheet" href="styles.css"></head><body><div class="rotate"><b>Rotate device sideways</b></div><main class="page-shell"><section class="ambulance-photo" id="lightbar" aria-label="Photographic front-facing ambulance with flashing warning lights">
+  <img src="assets/ambulance-front.webp" alt="Front view of a Fiat ambulance">
+  <div class="roof-grid" aria-hidden="true">
+    <i class="roof-segment r1 top outer-left"><b></b><b></b><b></b></i><i class="roof-segment r1 bottom outer-left"><b></b><b></b><b></b></i>
+    <i class="roof-segment r2 top outer-left"><b></b><b></b><b></b></i><i class="roof-segment r2 bottom outer-left"><b></b><b></b><b></b></i>
+    <i class="roof-segment r3 top inner-left"><b></b><b></b><b></b></i><i class="roof-segment r3 bottom inner-left"><b></b><b></b><b></b></i>
+    <i class="roof-segment r4 top centre-white-top"><b></b><b></b><b></b></i><i class="roof-segment r4 bottom centre-white-bottom"><b></b><b></b><b></b></i>
+    <i class="roof-segment r5 top inner-right"><b></b><b></b><b></b></i><i class="roof-segment r5 bottom inner-right"><b></b><b></b><b></b></i>
+    <i class="roof-segment r6 top outer-right"><b></b><b></b><b></b></i><i class="roof-segment r6 bottom outer-right"><b></b><b></b><b></b></i>
+    <i class="roof-segment r7 top outer-right"><b></b><b></b><b></b></i><i class="roof-segment r7 bottom outer-right"><b></b><b></b><b></b></i>
+  </div>
+  <i class="flash grille-left grille-blue"></i><i class="flash grille-right grille-white"></i>
+  <i class="headlight-flash headlight-left"></i><i class="headlight-flash headlight-right"></i>
+  <div class="registration">UCB1</div>
 </section>
-<section class="controller"><div class="button-grid">
-<button class="control large c999" id="btn999"><span>999</span></button><button class="control large csiren" id="btnSiren"><span>SIREN</span></button><button class="control clights" id="btnLights"><span>LIGHTS</span></button><button class="control" id="btnScene"><span>ARRIVED<br>SCENE</span></button><button class="control cancel" id="btnCancel"><span>CANCEL<br>ALL</span></button><button class="control horn" id="btnHorn"><span>HORN</span><small>HOLD</small></button>
-</div></section><p class="note">Browser-based training simulator. Do not use while driving.</p></main><script src="app.js"></script></body></html>
+<section class="controller"><div class="button-grid"><button class="control large c999" id="btn999">999</button><button class="control large csiren" id="btnSiren">SIREN</button><button class="control clights" id="btnLights">LIGHTS</button><button class="control" id="btnScene">ARRIVED<br>SCENE</button><button class="control cancel" id="btnCancel">CANCEL<br>ALL</button><button class="control horn" id="btnHorn">HORN<small>HOLD</small></button></div></section><p class="note">Browser-based training simulator. Do not use while driving.</p></main><script src="app.js"></script></body></html>
