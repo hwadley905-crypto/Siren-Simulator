@@ -118,3 +118,39 @@
 /* Keep the existing single opposite-side headlamp pattern, but reveal reflector detail rather than drawing an opaque block. */
 @keyframes headLeftRoof{0%{opacity:.04}5%{opacity:.82;box-shadow:inset 0 0 20px #fff,0 0 14px rgba(255,222,125,.78)}43%{opacity:.82;box-shadow:inset 0 0 20px #fff,0 0 14px rgba(255,222,125,.78)}49%,100%{opacity:.04;box-shadow:none}}
 @keyframes headRightRoof{0%,49%{opacity:.04;box-shadow:none}55%{opacity:.82;box-shadow:inset 0 0 20px #fff,0 0 14px rgba(255,222,125,.78)}93%{opacity:.82;box-shadow:inset 0 0 20px #fff,0 0 14px rgba(255,222,125,.78)}99%,100%{opacity:.04;box-shadow:none}}
+/* V18 exact headlamp lens masks. Solid warm fill, deliberately dimmer than blue warning flashes. */
+.hl-left{
+  left:25.00%!important;
+  top:52.93%!important;
+  width:11.40%!important;
+  height:9.28%!important;
+  clip-path:polygon(1% 2%,74% 10%,100% 89%,87% 100%,18% 79%,0 48%)!important;
+  border-radius:0!important;
+  background:#f0dc98!important;
+  mix-blend-mode:normal!important;
+  filter:none!important;
+}
+.hl-right{
+  right:25.00%!important;
+  top:52.93%!important;
+  width:11.40%!important;
+  height:9.28%!important;
+  clip-path:polygon(26% 10%,99% 2%,100% 48%,82% 79%,13% 100%,0 89%)!important;
+  border-radius:0!important;
+  background:#f0dc98!important;
+  mix-blend-mode:normal!important;
+  filter:none!important;
+}
+/* Same opposite-side timing, but fully opaque warm lenses with lower luminance than the blue strobes. */
+@keyframes headLeftRoof{
+  0%{opacity:0}
+  5%{opacity:1;background:#f0dc98;box-shadow:inset 0 0 9px #fff3c8,0 0 5px rgba(220,178,70,.34)}
+  43%{opacity:1;background:#f0dc98;box-shadow:inset 0 0 9px #fff3c8,0 0 5px rgba(220,178,70,.34)}
+  49%,100%{opacity:0;box-shadow:none}
+}
+@keyframes headRightRoof{
+  0%,49%{opacity:0;box-shadow:none}
+  55%{opacity:1;background:#f0dc98;box-shadow:inset 0 0 9px #fff3c8,0 0 5px rgba(220,178,70,.34)}
+  93%{opacity:1;background:#f0dc98;box-shadow:inset 0 0 9px #fff3c8,0 0 5px rgba(220,178,70,.34)}
+  99%,100%{opacity:0;box-shadow:none}
+}
