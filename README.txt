@@ -1,3 +1,3 @@
-HEADLAMP BORDER FIT V18
+INTENSE BLUE FLASH V19
 Upload index.html, styles.css, app.js, and the complete assets folder. Keep sounds unchanged.
-The headlamp overlays now use six-point masks traced inside the photographed lamp borders. The warm headlamp flash is fully opaque while active, but uses a muted cream fill and much smaller halo so it remains less bright than the dark-blue emergency lights. Existing roof/grille timing, opposite-side headlamp pattern, iOS playback support, and siren behavior are retained.
+Blue warning flashes now keep a saturated dark-blue face (#003f91) while using stronger pure-blue internal illumination and a much wider blue halo. No white fill has been added. Headlamp alignment/timing and other behavior remain as in V18.
