@@ -1,1 +1,1 @@
-Upload index.html, styles.css, app.js, and the complete assets folder to the repository root. Keep the existing sounds folder unchanged. This is the complete reference-pattern version; no manual code editing is required.
+Upload index.html, styles.css, app.js, and the complete assets folder. Keep the existing sounds folder unchanged. This complete version recalibrates roof, grille, headlamp, and plate coordinates to the supplied ambulance asset; lengthens and brightens warm headlamp pulses; and follows the reference grouping from the supplied frames.
