@@ -1,3 +1,3 @@
-SEVEN-MODULE TRIPLE-FLASH V12
+YELLOW ROOF + IOS PLAYBACK V15
 Upload index.html, styles.css, app.js, and the complete assets folder. Keep the existing sounds folder unchanged.
-Changes: top roof row removed; only the lower seven modules remain. Centre module stays white while lights are active. Three left modules flash dark blue three times, each pulse approximately 0.5 seconds, then three right modules do the same. Headlights and grille follow the active side. Full pattern repeats every 6 seconds.
+The removed upper lightbar row is now covered with ambulance-yellow bodywork rather than a black metallic strip. All V13 lighting behaviour and the V14 iOS playback-session change are retained.

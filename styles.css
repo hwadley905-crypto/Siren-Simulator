@@ -54,3 +54,29 @@
 .ambulance-photo.is-active .gr-white,.ambulance-photo.is-active .hl-right{animation:rightAuxTriple 6s ease-in-out infinite!important}
 @keyframes leftAuxTriple{0%{opacity:.06}1.3%,8.3%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}9.7%,16.6%{opacity:.06}18%,25%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}26.4%,33.3%{opacity:.06}34.7%,41.7%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}43.1%,100%{opacity:.06}}
 @keyframes rightAuxTriple{0%,50%{opacity:.06}51.3%,58.3%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}59.7%,66.6%{opacity:.06}68%,75%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}76.4%,83.3%{opacity:.06}84.7%,91.7%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}93.1%,100%{opacity:.06}}
+/* V13 final requested timing/alignment overrides. */
+/* Visually remove the unused upper physical row from the base image. */
+.ambulance-photo::before{content:"";position:absolute;left:28.82%;top:5.03%;width:41.45%;height:2.18%;z-index:3;background:linear-gradient(180deg,#31363b 0%,#171c20 55%,#090d10 100%);border-radius:3px 3px 0 0;box-shadow:inset 0 0 0 1px #555;pointer-events:none}
+/* Bottom seven boxes precisely occupy the remaining lower row. */
+.roof-grid{left:28.95%!important;top:7.13%!important;width:41.17%!important;height:2.22%!important;grid-template-rows:1fr!important;column-gap:.70%!important;padding:.10% .18%!important;z-index:4!important}.module.bottom{grid-row:1!important;border-radius:2px!important}.module.top{display:none!important}
+/* 3 flashes fit into 0.5 seconds total: ~120 ms on, ~47 ms off; side changes after the burst. */
+.ambulance-photo.is-active .left-bank{animation:leftBurst1s 1s linear infinite!important}.ambulance-photo.is-active .right-bank{animation:rightBurst1s 1s linear infinite!important}
+@keyframes leftBurst1s{0%,11.9%{opacity:1;background:#237bd0;box-shadow:inset 0 0 10px #dff6ff,0 0 13px #299bff}12%,16.6%{opacity:.04;box-shadow:none}16.7%,28.6%{opacity:1;background:#237bd0;box-shadow:inset 0 0 10px #dff6ff,0 0 13px #299bff}28.7%,33.3%{opacity:.04;box-shadow:none}33.4%,45.3%{opacity:1;background:#237bd0;box-shadow:inset 0 0 10px #dff6ff,0 0 13px #299bff}45.4%,100%{opacity:.04;box-shadow:none}}
+@keyframes rightBurst1s{0%,49.9%{opacity:.04;box-shadow:none}50%,61.9%{opacity:1;background:#237bd0;box-shadow:inset 0 0 10px #dff6ff,0 0 13px #299bff}62%,66.6%{opacity:.04;box-shadow:none}66.7%,78.6%{opacity:1;background:#237bd0;box-shadow:inset 0 0 10px #dff6ff,0 0 13px #299bff}78.7%,83.3%{opacity:.04;box-shadow:none}83.4%,95.3%{opacity:1;background:#237bd0;box-shadow:inset 0 0 10px #dff6ff,0 0 13px #299bff}95.4%,100%{opacity:.04;box-shadow:none}}
+/* Centre white module flashes every 0.2 seconds (5 Hz), independent of blue banks. */
+.ambulance-photo.is-active .centre-white{animation:centreFiveHz .2s linear infinite!important}@keyframes centreFiveHz{0%,59%{opacity:1;background:#fff;box-shadow:inset 0 0 9px #fff,0 0 11px #e6fbff}60%,100%{opacity:.06;box-shadow:none}}
+/* Both grille lamps are blue; left grille is paired with right roof, right grille with left roof. */
+.grille{background:#237bd0!important}.ambulance-photo.is-active .gl-blue{animation:rightSingleGrille 1s ease-in-out infinite!important}.ambulance-photo.is-active .gr-white{animation:leftSingleGrille 1s ease-in-out infinite!important}
+@keyframes leftSingleGrille{0%{opacity:.05}4%,44%{opacity:1;background:#237bd0;box-shadow:inset 0 0 8px #dff6ff,0 0 14px #299bff}49%,100%{opacity:.05;box-shadow:none}}@keyframes rightSingleGrille{0%,49%{opacity:.05;box-shadow:none}54%,94%{opacity:1;background:#237bd0;box-shadow:inset 0 0 8px #dff6ff,0 0 14px #299bff}99%,100%{opacity:.05;box-shadow:none}}
+/* Headlamp overlays repositioned to the illuminated reflector interiors, opaque and brighter. Left lamp pairs with right roof and vice versa. */
+.hl-left{left:25.18%!important;top:53.28%!important;width:10.72%!important;height:7.78%!important;clip-path:polygon(5% 13%,18% 4%,84% 1%,97% 14%,90% 72%,77% 92%,21% 97%,7% 81%)!important;background:#fff4c4!important;mix-blend-mode:normal!important}.hl-right{right:25.18%!important;top:53.28%!important;width:10.72%!important;height:7.78%!important;clip-path:polygon(3% 14%,16% 1%,82% 4%,95% 13%,93% 81%,79% 97%,23% 92%,10% 72%)!important;background:#fff4c4!important;mix-blend-mode:normal!important}
+.ambulance-photo.is-active .hl-left{animation:headRightRoof 1s ease-in-out infinite!important}.ambulance-photo.is-active .hl-right{animation:headLeftRoof 1s ease-in-out infinite!important}
+/* One long headlamp glow per opposite-side roof burst, not three pulses. */
+@keyframes headLeftRoof{0%{opacity:.08}5%{opacity:1;background:#fff5c8;box-shadow:inset 0 0 28px #fff,0 0 18px rgba(255,230,145,.9)}43%{opacity:1;background:#fff5c8;box-shadow:inset 0 0 28px #fff,0 0 18px rgba(255,230,145,.9)}49%,100%{opacity:.07;box-shadow:none}}@keyframes headRightRoof{0%,49%{opacity:.07;box-shadow:none}55%{opacity:1;background:#fff5c8;box-shadow:inset 0 0 28px #fff,0 0 18px rgba(255,230,145,.9)}93%{opacity:1;background:#fff5c8;box-shadow:inset 0 0 28px #fff,0 0 18px rgba(255,230,145,.9)}99%,100%{opacity:.07;box-shadow:none}}
+/* V15: blend the removed upper lightbar row into the ambulance roof. */
+.ambulance-photo::before{
+  background:linear-gradient(180deg,#f3f13c 0%,#eceb35 48%,#dedc2e 100%)!important;
+  border:0!important;
+  border-radius:2px!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,190,.45),inset 0 -1px 0 rgba(145,140,10,.22)!important;
+}
