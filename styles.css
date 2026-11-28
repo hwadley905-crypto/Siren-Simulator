@@ -30,3 +30,27 @@
 .ambulance-photo.is-active .gl-blue{animation:grilleSolidA 1.5s ease-in-out infinite!important}.ambulance-photo.is-active .gr-white{animation:grilleSolidB 1.5s ease-in-out infinite!important}
 @keyframes grilleSolidA{0%{opacity:.08}4%{opacity:1;background:#effdff;box-shadow:0 0 4px #fff,0 0 12px #168fff}46%{opacity:1;background:#effdff;box-shadow:0 0 4px #fff,0 0 12px #168fff}50%,100%{opacity:.08;box-shadow:none}}
 @keyframes grilleSolidB{0%,50%{opacity:.08;box-shadow:none}54%{opacity:1;background:#fff;box-shadow:0 0 5px #fff,0 0 12px #dff9ff}96%{opacity:1;background:#fff;box-shadow:0 0 5px #fff,0 0 12px #dff9ff}100%{opacity:.08;box-shadow:none}}
+/* V12: single seven-module row; darker blue; 3 x 0.5s pulses per side before swapping. */
+.roof-grid{grid-template-rows:1fr!important;top:7.08%!important;height:2.08%!important;row-gap:0!important;padding:.08% .20%!important}
+.module.top{display:none!important}.module.bottom{grid-row:1!important}
+/* Disable every earlier roof animation. */
+.ambulance-photo.is-active .module{animation:none!important;opacity:.07;background:transparent;box-shadow:none}
+/* Centre lens remains white while warning lights are active, with a restrained breathing intensity. */
+.ambulance-photo.is-active .centre-white{animation:centreWhiteHold 6s ease-in-out infinite!important}
+/* Left bank emits three 0.5 second flashes, then right bank emits three. Full cycle: 6 seconds. */
+.ambulance-photo.is-active .left-bank{animation:leftTriple 6s ease-in-out infinite!important}
+.ambulance-photo.is-active .right-bank{animation:rightTriple 6s ease-in-out infinite!important}
+@keyframes centreWhiteHold{0%,100%{opacity:.82;background:#f5fbff;box-shadow:inset 0 0 5px #fff,0 0 7px rgba(235,250,255,.7)}50%{opacity:1;background:#fff;box-shadow:inset 0 0 7px #fff,0 0 10px rgba(235,250,255,.85)}}
+@keyframes leftTriple{
+0%{opacity:.08;box-shadow:none}1.3%,8.3%{opacity:1;background:#1763ae;box-shadow:inset 0 0 7px #79bfff,0 0 10px rgba(0,83,180,.75)}9.7%,16.6%{opacity:.08;box-shadow:none}
+18%,25%{opacity:1;background:#1763ae;box-shadow:inset 0 0 7px #79bfff,0 0 10px rgba(0,83,180,.75)}26.4%,33.3%{opacity:.08;box-shadow:none}
+34.7%,41.7%{opacity:1;background:#1763ae;box-shadow:inset 0 0 7px #79bfff,0 0 10px rgba(0,83,180,.75)}43.1%,100%{opacity:.08;box-shadow:none}}
+@keyframes rightTriple{
+0%,50%{opacity:.08;box-shadow:none}51.3%,58.3%{opacity:1;background:#1763ae;box-shadow:inset 0 0 7px #79bfff,0 0 10px rgba(0,83,180,.75)}59.7%,66.6%{opacity:.08;box-shadow:none}
+68%,75%{opacity:1;background:#1763ae;box-shadow:inset 0 0 7px #79bfff,0 0 10px rgba(0,83,180,.75)}76.4%,83.3%{opacity:.08;box-shadow:none}
+84.7%,91.7%{opacity:1;background:#1763ae;box-shadow:inset 0 0 7px #79bfff,0 0 10px rgba(0,83,180,.75)}93.1%,100%{opacity:.08;box-shadow:none}}
+/* Synchronize grille/headlights to the side currently pulsing. Each glow follows its side's three pulses. */
+.ambulance-photo.is-active .gl-blue,.ambulance-photo.is-active .hl-left{animation:leftAuxTriple 6s ease-in-out infinite!important}
+.ambulance-photo.is-active .gr-white,.ambulance-photo.is-active .hl-right{animation:rightAuxTriple 6s ease-in-out infinite!important}
+@keyframes leftAuxTriple{0%{opacity:.06}1.3%,8.3%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}9.7%,16.6%{opacity:.06}18%,25%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}26.4%,33.3%{opacity:.06}34.7%,41.7%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}43.1%,100%{opacity:.06}}
+@keyframes rightAuxTriple{0%,50%{opacity:.06}51.3%,58.3%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}59.7%,66.6%{opacity:.06}68%,75%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}76.4%,83.3%{opacity:.06}84.7%,91.7%{opacity:.9;background:#fff1b7;box-shadow:inset 0 0 18px #fff,0 0 11px rgba(255,224,145,.65)}93.1%,100%{opacity:.06}}
