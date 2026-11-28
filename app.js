@@ -3,8 +3,7 @@ const buttons = {
   siren: document.querySelector("#btnSiren"),
   scene: document.querySelector("#btnScene"),
   cancel: document.querySelector("#btnCancel"),
-  horn: document.querySelector("#btnHorn"),
-  lights: document.querySelector("#btnLights")
+  horn: document.querySelector("#btnHorn")
 };
 
 const tones = [
@@ -12,8 +11,7 @@ const tones = [
   { file: "sounds/Siren Yelp.wav", frequency: 820 },
   { file: "sounds/Siren Buzzer.wav", frequency: 220 }
 ];
-const state = { response: false, siren: false, horn: false, lightsManual: false, toneIndex: 0 };
-const lightbar = document.querySelector("#lightbar");
+const state = { response: false, siren: false, horn: false, toneIndex: 0 };
 const clips = {
   tones: tones.map(tone => new Audio(tone.file)),
   response: new Audio("sounds/Siren 999.wav"),
@@ -74,10 +72,6 @@ function render() {
   setActive(buttons.siren, state.siren);
   setActive(buttons.scene, false);
   setActive(buttons.horn, state.horn);
-  const lightsActive = state.response || state.lightsManual;
-  setActive(buttons.lights, lightsActive);
-  lightbar.classList.toggle("is-active", lightsActive);
-  lightbar.setAttribute("aria-hidden", String(!lightsActive));
 }
 function clearSirenTapTimer() {
   if (sirenTapTimer) clearTimeout(sirenTapTimer);
@@ -85,15 +79,9 @@ function clearSirenTapTimer() {
 }
 function resetEmergencyState() {
   clearSirenTapTimer();
-  state.response = false; state.siren = false; state.horn = false; state.lightsManual = false; state.toneIndex = 0;
+  state.response = false; state.siren = false; state.horn = false; state.toneIndex = 0;
   stopSirens(); clips.horn.pause(); clips.horn.currentTime = 0; render();
 }
-
-buttons.lights.addEventListener("click", () => {
-  state.lightsManual = !state.lightsManual;
-  beep(state.lightsManual ? 1900 : 1450);
-  render();
-});
 
 buttons.response.addEventListener("click", async () => {
   if (!state.response) {

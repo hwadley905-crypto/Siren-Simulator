@@ -1,0 +1,1 @@
+Upload index.html, styles.css, app.js, and the assets folder to the repository root. Keep sounds unchanged. The front display is photographic with Battenburg markings, AMBULANCE markings, Fiat badge and a UCB1 registration overlay. 999 and LIGHTS activate alternating blue overlays.
